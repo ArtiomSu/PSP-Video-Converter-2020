@@ -38,17 +38,20 @@ For highest quality use: ./PSP-Video-Converter-2020.sh input_file_path.mp4 outpu
 
 ### extra: youtubedl_psp.sh
 
-This script created by https://github.com/leleobhz/ and based on PSP-Video-Converter-2020.sh is targeted to best possible encoding a Youtube URL. 
+This script created by https://github.com/leleobhz/ and based on PSP-Video-Converter-2020.sh is targeted to best possible encoding a Youtube (And any supported platform like Instagram) URL.
 
 #### youtubedl_psp requirements
 * Same `ffmpeg` as PSP-Video-Converter-2020.sh
-* `youtube-dl` (https://youtube-dl.org/) in latest version possible (Tested with 2020.09.20)
-* `aria2c` for faster downloads (Usually available with `apt install aria2` or `yum install aria2`)
+* `yt-dlp` (https://github.com/yt-dlp/yt-dlp) in latest version possible (Tested with stable@2026.03.17)
 
 #### youtubedl_psp usage
 
 ```
 Single command: ./youtubedl_psp.sh <youtube url>
+```
+
+```
+Custom Yt-dlp parameters command: YT_DLP_EXTRA_ARGS="-f bestvideo+bestaudio" ./youtubedl_psp.sh <youtube url>
 ```
 
 Output will generate .mp4 ready for the card and .THM with a 160x120 scaled+pan thumbnail from youtube thumbnail image.
